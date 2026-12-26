@@ -11,5 +11,3 @@ Python 3.13. В виртуальном окружении выполните:
 Результаты сохраняются в results. Файл rejected.csv содержит исключённые строки с исходными индексами. Для воспроизведения исходного CSV используйте:
 
     python -c "from analysis import generate; generate().to_csv('dataset.csv', index=False)"
-
-Исходный код и пояснения подготовлены с помощью OpenAI Codex.
